@@ -1,0 +1,63 @@
+{
+  "name": "Light Up My Sky — Fireworks color palettes",
+  "description": "Coordinated six-color palettes for a virtual fireworks sky. Use them to plan a balanced sequence of three or four bursts, or as hex references for holiday graphics.",
+  "colorsPerPalette": 6,
+  "palettes": [
+    {
+      "id": "aurora-ribbon",
+      "name": "Aurora Ribbon",
+      "occasion": "New Year / winter nights",
+      "description": "Cool mint and electric blue ribbons with a violet-pink ribbon twist.",
+      "colors": ["#00F5D4", "#00BBF9", "#9B5DE5", "#F15BB5", "#FEE440", "#FFFFFF"]
+    },
+    {
+      "id": "golden-finale",
+      "name": "Golden Finale",
+      "occasion": "Finale bursts and midnight countdowns",
+      "description": "Layered golds that build to a bright champagne finish.",
+      "colors": ["#FFD60A", "#FFC300", "#FF9F1C", "#FF7B00", "#E85D04", "#FFF8E7"]
+    },
+    {
+      "id": "rose-nebula",
+      "name": "Rose Nebula",
+      "occasion": "Romance and Valentine's Day",
+      "description": "Soft blush petals with a bold raspberry heart.",
+      "colors": ["#FF4D6D", "#FF8FA3", "#FFB3C1", "#C9184A", "#FF7B54", "#FFE5EC"]
+    },
+    {
+      "id": "ocean-bloom",
+      "name": "Ocean Bloom",
+      "occasion": "Summer parties and birthdays",
+      "description": "Refreshing sea-glass blues with one sunny pop.",
+      "colors": ["#0077B6", "#00B4D8", "#48CAE4", "#90E0EF", "#CAF0F8", "#FFD166"]
+    },
+    {
+      "id": "snowfall-spark",
+      "name": "Snowfall Spark",
+      "occasion": "Christmas Eve and quiet winter nights",
+      "description": "Soft white and ice blue with a hint of winter rose.",
+      "colors": ["#F8F9FA", "#DEE2E6", "#ADB5BD", "#A2D2FF", "#BDE0FE", "#FFAFCC"]
+    },
+    {
+      "id": "carnival-pop",
+      "name": "Carnival Pop",
+      "occasion": "Birthdays and group celebrations",
+      "description": "High-energy pinks, violet, blue, and a lemon highlight.",
+      "colors": ["#F72585", "#7209B7", "#3A0CA3", "#4361EE", "#4CC9F0", "#FFD60A"]
+    },
+    {
+      "id": "midnight-garden",
+      "name": "Midnight Garden",
+      "occasion": "Elegant dinners and anniversary nights",
+      "description": "Deep foliage greens with a restrained antique gold accent.",
+      "colors": ["#1B4332", "#2D6A4F", "#52B788", "#95D5B2", "#D8F3DC", "#C9A227"]
+    },
+    {
+      "id": "phoenix-dawn",
+      "name": "Phoenix Dawn",
+      "occasion": "Big reopenings and bold finales",
+      "description": "Smoldering red through orange into warm daylight gold.",
+      "colors": ["#9D0208", "#D00000", "#E85D04", "#F48C06", "#FFBA08", "#FFE8A3"]
+    }
+  ]
+}
